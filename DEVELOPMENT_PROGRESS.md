@@ -12,6 +12,6 @@
 | PHP syntax script | Implemented, blocked | Deliberately fails without application PHP |
 | Runtime/authorization/application browser suites | Blocked | Cannot assert unknown application contracts |
 | Migration plan | Provisional | Must be refined from route/permission inventory |
-| Foundation branch/commit | Pending final Git verification | development/nexus-foundation |
-| Pull request | Blocked | Remote has no base branch/ref |
+| Foundation branch/commit | Committed and pushed | development/nexus-foundation; initial commit a7192ed |
+| Pull request | Attempted, blocked | GitHub rejects missing main base ref; existing application baseline required |
 | Production changes | None | No production connections made |

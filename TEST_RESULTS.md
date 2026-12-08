@@ -19,3 +19,7 @@
 No application tests are claimed to pass. No production connections, external emails, MQTT/RF commands or payment requests were made. Package installation used the package registry; browser checks used only an ephemeral local fixture.
 
 Application startup deliberately exits 2 with the missing-source blocker. Future runtime and authorization tests must exercise the real application, including denied/cross-tenant operations, rather than substitute passing fixtures.
+
+## Delivery verification
+
+Foundation committed and pushed to `development/nexus-foundation`. `main` does not exist. GitHub PR creation was attempted and rejected with “Base ref must be a branch”; no PR was created. No main branch was created or modified. Cloud draft `install_script` and `start_skill` were saved; no publication occurred.
