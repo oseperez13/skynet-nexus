@@ -1,0 +1,14 @@
+# Nexus migration plan
+
+This is a proposed sequence, not a source-validated implementation plan. The destination is a complete Nexus interface for all existing functionality, not a directory of Classic links.
+
+1. Recover and pin Classic/NG-05 source, root instructions, sanitized schema and version requirements. Inventory routes, APIs, background jobs, permissions, external integrations and existing tests. Establish a recoverable baseline on a development branch.
+2. Reproduce the current application in an isolated lab. Use a database-only account restricted to the test schema. Block external application egress; isolate local services on a Docker internal network where supported. Route email to a local sink, payments to deterministic local stubs, MQTT to a local broker with no bridges, and Watchtower/RF to an inert simulator with no hardware access. Verify blocked destinations as well as successful local simulations.
+3. Seed synthetic Platform Master Administrator, administrator, organization administrator, founding member, annual member and community member using the actual schema/password API. Include cross-organization, expired membership, anonymous and denied cases. No production records or credentials.
+4. Capture parity tests for Classic and NG-05 before modifying UI. Run PHP syntax, meaningful runtime requests, authentication/session/CSRF and role/tenant authorization checks. Test desktop/mobile browser flows, keyboard access, PWA behavior and relevant accessibility assertions.
+5. Reproduce NG-06 R2 in the same lab using its actual revision and request. Diagnose from error logs and stack traces, compare to NG-05 and add a regression test. HTTP 500 alone is not a root cause. If artifacts remain unavailable, retain an explicit evidence gap.
+6. Define shared Nexus layout, tokens, navigation, components and responsive/accessibility behavior. Preserve server authorization and business rules. Migrate route groups incrementally with parity gates and rollback checkpoints.
+7. Cover public website, membership, organizations, administration, Academy, communications, maps, Sentinel, Watchtower and store, including dashboard, credentials, PWA and Studio. Confirm ordering from dependency analysis. Every original route/function must map to an implemented Nexus flow or an explicitly reviewed compatibility redirect; links to Classic do not count as completion.
+8. Require all route inventory rows, role/tenant matrices, runtime tests and desktop/mobile flows to pass before proposing a release. Review security, performance, accessibility, recovery and functional parity. Prepare PRs for review; never merge or deploy production as part of this assignment.
+
+The full route count, estimates, exact migration boundaries and root cause remain unknown until application evidence is supplied.

@@ -1,0 +1,6 @@
+{
+  "name": "skynet-lab-tooling",
+  "private": true,
+  "description": "Local laboratory tooling; application source is not present yet",
+  "devDependencies": {"playwright": "1.65.2"}
+}

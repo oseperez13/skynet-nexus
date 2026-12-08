@@ -1,0 +1,16 @@
+area,route,source,authentication,permissions,side_effects,status
+Administration,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Academy,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Communications,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Maps,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Membership,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Organizations,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Sentinel,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Watchtower,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,RF_MQTT_must_be_simulated,blocked_missing_source
+Public website,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Store,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,payments_must_be_simulated,blocked_missing_source
+Nexus dashboard NG-05,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Digital credentials,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+PWA,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Accessibility,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
+Dashboard Studio,UNKNOWN,NOT_SUPPLIED,UNKNOWN,UNKNOWN,UNKNOWN,blocked_missing_source
